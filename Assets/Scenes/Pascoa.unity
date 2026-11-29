@@ -7079,6 +7079,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1967442318d90bb45864f564768271da, type: 3}
+--- !u!1 &1710702524 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8792908573478389914, guid: 1967442318d90bb45864f564768271da, type: 3}
+  m_PrefabInstance: {fileID: 1710702523}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &1710702525 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8812768823319821050, guid: 1967442318d90bb45864f564768271da, type: 3}
@@ -44978,7 +44983,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 920}
+  m_SizeDelta: {x: 1980, y: 1100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &585778183315196431
 Transform:
@@ -141089,7 +141094,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &2098774363772331827
 GameObject:
   m_ObjectHideFlags: 0
@@ -147843,8 +147848,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -28.050003, y: 3.7250977}
-  m_SizeDelta: {x: -209.5, y: -1154.05}
+  m_AnchoredPosition: {x: -28.049988, y: 32.02495}
+  m_SizeDelta: {x: -209.5, y: -1097.45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &2200853139170044487
 Transform:
@@ -215797,10 +215802,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -239739,8 +239744,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Quem n\xE3o quer ganhar um ursinho de pel\xFAcia do urs\xE3o ou ursona
-    que chamamos de companheiro, n\xE3o \xE9 mesmo?"
+  m_text: "Um ovo que te faz lembrar da inf\xE2ncia, dos momentos em que voc\xEA
+    e sua alma g\xEAmea ainda eram crian\xE7as. E tem a apar\xEAncia fofa de um animalzinho
+    que a sua alma g\xEAmea adora."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -249104,9 +249110,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Uma caixa com diversos tipos de chocolate, uma \xF3tima escolha para quem
-    busca um melhor custo benef\xEDcio , mas ningu\xE9m garante que voc\xEA n\xE3o
-    pegou isso de ultima por ter se esquecido dessa data importante"
+  m_text: "Ovinhos coloridinhos para o seu amorzinho. S\xE3o apenas ovos, n\xE3o
+    s\xE3o de chocolate, s\xE3o apenas ovos coloridos para decorar."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -258646,7 +258651,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::passarfase
   PodeIr: 0
-  "textoAvan\xE7ar": {fileID: 0}
+  "textoAvan\xE7ar": {fileID: 1710702524}
   videoPlayer: {fileID: 0}
   telaDoVideo: {fileID: 0}
   StrNormal: {fileID: 0}
@@ -393529,9 +393534,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Um cora\xE7\xE3o cheio de chocolates dentro \xE9 tudo para seu parceiro,
-    mostra carinho e dedica\xE7\xE3o na escolha do presente. Mas \xE9 comida n\xE3o
-    dura muito"
+  m_text: 'Um presente de chocolate, dentro de uma fina capa dourada. Um doce muito
+    saboroso que te faz lamber os dedinhos do seu amor rsrs.
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -410046,8 +410052,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -45.399998, y: 137.92508}
-  m_SizeDelta: {x: -180.2, y: -885.65015}
+  m_AnchoredPosition: {x: -45.399998, y: 125.77507}
+  m_SizeDelta: {x: -180.2, y: -909.9502}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!54 &6373207238577149574
 Rigidbody:
@@ -432781,8 +432787,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -11.350014, y: -274.09985}
-  m_SizeDelta: {x: -207.30003, y: -1015.6003}
+  m_AnchoredPosition: {x: -11.350014, y: -242.09988}
+  m_SizeDelta: {x: -207.30003, y: -951.60034}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &6730847246329269549
 GameObject:
@@ -502166,7 +502172,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 1000}
+  m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &7820514533209792568
 GameObject:

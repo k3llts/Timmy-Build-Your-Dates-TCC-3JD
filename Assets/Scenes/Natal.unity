@@ -10502,6 +10502,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4021483580222725126, guid: 6d64e63e4bc67434a9efe45209f9caf1, type: 3}
+      propertyPath: "textoAvan\xE7ar"
+      value: 
+      objectReference: {fileID: 2991089380626108511}
     - target: {fileID: 4066599156694688996, guid: 6d64e63e4bc67434a9efe45209f9caf1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -69.4
@@ -15362,7 +15366,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 920}
+  m_SizeDelta: {x: 1980, y: 1100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &594417248106434574
 MonoBehaviour:
@@ -17058,7 +17062,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!1 &2107064725082729175
 GameObject:
   m_ObjectHideFlags: 0
@@ -17287,8 +17291,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -28.050003, y: 3.7250977}
-  m_SizeDelta: {x: -209.5, y: -1154.05}
+  m_AnchoredPosition: {x: -29.549995, y: 36.42511}
+  m_SizeDelta: {x: -212.50002, y: -1088.6501}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2222030629982052486
 GameObject:
@@ -17955,6 +17959,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1967442318d90bb45864f564768271da, type: 3}
+--- !u!1 &2991089380626108511 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8792908573478389914, guid: 1967442318d90bb45864f564768271da, type: 3}
+  m_PrefabInstance: {fileID: 2991089380626108510}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &3028611732034793274
 Transform:
   m_ObjectHideFlags: 0
@@ -18190,10 +18199,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -18626,8 +18635,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Quem n\xE3o quer ganhar um ursinho de pel\xFAcia do urs\xE3o ou ursona
-    que chamamos de companheiro, n\xE3o \xE9 mesmo?"
+  m_text: "Uma lembran\xE7a brilhante dos momentos especiais com aquela pessoa amada,
+    em casa, juntos, assistindo um filme debaixo de uma coberta, as mem\xF3rias de
+    momentos assim n\xE3o t\xEAm pre\xE7o!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -18914,9 +18924,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Uma caixa com diversos tipos de chocolate, uma \xF3tima escolha para quem
-    busca um melhor custo benef\xEDcio , mas ningu\xE9m garante que voc\xEA n\xE3o
-    pegou isso de ultima por ter se esquecido dessa data importante"
+  m_text: "Seu presente especial... para sua pessoa especial... durante uma data
+    t\xE3o especial... \xE9 um singular doce...? Reflita sobre seus conceitos."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -21315,9 +21324,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Um cora\xE7\xE3o cheio de chocolates dentro \xE9 tudo para seu parceiro,
-    mostra carinho e dedica\xE7\xE3o na escolha do presente. Mas \xE9 comida n\xE3o
-    dura muito"
+  m_text: "Sendo de frutas ou de chocolate, \xE9 um bom cl\xE1ssico da \xE9poca do
+    natal, um bom lanche para um momento com algu\xE9m especial, mas n\xE3o \xE9
+    algo muito especial."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -21686,8 +21695,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -45.399998, y: 137.92508}
-  m_SizeDelta: {x: -180.2, y: -885.65015}
+  m_AnchoredPosition: {x: -39.350006, y: 121.92511}
+  m_SizeDelta: {x: -168.09998, y: -917.65015}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &6416862900486103608
 GameObject:
@@ -21921,8 +21930,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -11.350014, y: -274.09985}
-  m_SizeDelta: {x: -207.30003, y: -1015.6003}
+  m_AnchoredPosition: {x: -19.2, y: -239.2998}
+  m_SizeDelta: {x: -209.59999, y: -946.0003}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &6745175864015252016
 MonoBehaviour:
@@ -23442,7 +23451,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 1000}
+  m_SizeDelta: {x: 1920, y: 1080}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!153 &7828090101435706962
 ConfigurableJoint:
