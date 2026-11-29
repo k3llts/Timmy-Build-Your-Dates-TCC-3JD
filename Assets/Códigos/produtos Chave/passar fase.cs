@@ -19,14 +19,17 @@ public class passarfase : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        telaDoVideo.SetActive(false);
-        if (Pontos == 300)
-        {
-            Indicar.text = "Pontuação perfeita";
-        }
-        else if (Pontos < 300)
-        {
-            Indicar.text = "Você pode fazer melhor pelo seu amor!";
+        if (telaDoVideo != null) 
+        { 
+            telaDoVideo.SetActive(false);
+            if (Pontos == 300)
+            {
+                Indicar.text = "Pontuação perfeita";
+            }
+            else if (Pontos < 300)
+            {
+                Indicar.text = "Você pode fazer melhor pelo seu amor!";
+            }
         }
     }
 
@@ -55,20 +58,23 @@ public class passarfase : MonoBehaviour
         }
     }
 
-    public void CutsceneFim() 
+    public void CutsceneFim()
     {
-        if (Pontos == 300) 
-        {
-            Cursor.lockState = CursorLockMode.Locked;
-            Cursor.visible = false;
-            telaDoVideo.SetActive(true);
-            videoPlayer.Play();
-        }
-        else if (Pontos < 300) 
-        {
-            voltarInicio();
-        }
-        Invoke("voltarInicio", 171f);
+        if (telaDoVideo != null) 
+        { 
+            if (Pontos == 300)
+            {
+                Cursor.lockState = CursorLockMode.Locked;
+                Cursor.visible = false;
+                telaDoVideo.SetActive(true);
+                videoPlayer.Play();
+            }
+            else if (Pontos < 300)
+            {
+                voltarInicio();
+            }
+            Invoke("voltarInicio", 171f);
+            }
     }
 
     public void voltarInicio()

@@ -3,7 +3,9 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class TelaInicio : MonoBehaviour
-{ 
+{
+    public AudioSource musiquinha;
+
     //botões
     public GameObject Iniciar;
     public GameObject Config;
@@ -50,6 +52,7 @@ public class TelaInicio : MonoBehaviour
         cutscene.SetActive(false);
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+        musiquinha.Play();
     }
 
 
