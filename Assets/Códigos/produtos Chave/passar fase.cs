@@ -6,7 +6,7 @@ public class passarfase : MonoBehaviour
 {
     public bool PodeIr = false;
     public GameObject textoAvançar;
-    public VideoPlayer videoPlayer;
+    public VideoPlayer TocadorVideo;
     public GameObject telaDoVideo;
 
 
@@ -67,7 +67,7 @@ public class passarfase : MonoBehaviour
                 Cursor.lockState = CursorLockMode.Locked;
                 Cursor.visible = false;
                 telaDoVideo.SetActive(true);
-                videoPlayer.Play();
+                TocadorVideo.Play();
             }
             else if (Pontos < 300)
             {

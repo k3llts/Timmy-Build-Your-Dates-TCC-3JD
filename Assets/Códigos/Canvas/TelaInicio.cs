@@ -1,6 +1,7 @@
 using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Video;
 
 public class TelaInicio : MonoBehaviour
 {
@@ -18,7 +19,9 @@ public class TelaInicio : MonoBehaviour
     public GameObject painelItens;
     public GameObject telaC;
 
-    public GameObject cutscene;
+    public VideoPlayer TocadorVideo;
+    public GameObject pré;
+    public GameObject cena;
 
 
     [HideInInspector] public static bool ursin = false;
@@ -39,7 +42,7 @@ public class TelaInicio : MonoBehaviour
         Cursor.visible = false;
         painelItens.SetActive(false);
 
-        Invoke("PararVideo", 130f);
+        Invoke("PararInicio", 19f);
     }
 
     // Update is called once per frame
@@ -47,16 +50,26 @@ public class TelaInicio : MonoBehaviour
     {
 
     }
-    private void PararVideo()
+    private void PararInicio()
     {
-        cutscene.SetActive(false);
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+        pré.SetActive(false);
         musiquinha.Play();
     }
 
 
     public void jogar()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        cena.SetActive(true);
+        Invoke("PararVidio", 130f);
+        TocadorVideo.Play();
+        musiquinha.Stop();
+    }
+
+    public void PararVidio()
     {
         SceneManager.LoadScene("Dia12");
     }
