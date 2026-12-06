@@ -162,7 +162,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 549b44e9e6706b54fb70f511ab38f416, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ceddf3149a806ce40a1235cebd33ded8, type: 3}
+  m_Resource: {fileID: 8300000, guid: 30f39c962c3818e46be528cba75971ba, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -132872,7 +132872,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5303123069111804349}
   m_Layer: 7
-  m_Name: protagonista (1)
+  m_Name: protagonista
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -136279,7 +136279,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 4634744406154532433}
   m_Direction: 0
   m_MinValue: 0.0001
-  m_MaxValue: 0.2
+  m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 0.0001
   m_OnValueChanged:
@@ -141094,7 +141094,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &2098774363772331827
 GameObject:
   m_ObjectHideFlags: 0
@@ -258652,7 +258652,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::passarfase
   PodeIr: 0
   "textoAvan\xE7ar": {fileID: 1710702524}
-  videoPlayer: {fileID: 0}
+  TocadorVideo: {fileID: 0}
   telaDoVideo: {fileID: 0}
   StrNormal: {fileID: 0}
   StrSorridente: {fileID: 0}

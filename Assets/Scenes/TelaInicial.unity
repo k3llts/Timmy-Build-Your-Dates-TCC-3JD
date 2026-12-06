@@ -785,6 +785,7 @@ MonoBehaviour:
   painelItens: {fileID: 1955362514}
   telaC: {fileID: 8491851060822214524}
   TocadorVideo: {fileID: 1490946761}
+  PreVidio: {fileID: 1565456320}
   "pr\xE9": {fileID: 1142102139}
   cena: {fileID: 473839036}
 --- !u!114 &331454004
@@ -2697,7 +2698,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 549b44e9e6706b54fb70f511ab38f416, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 528a9382bf2ebe546bbe70ef9e4e8f31, type: 3}
+  m_Resource: {fileID: 8300000, guid: 1d456568138be024288b061c7fe4a399, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -6934,7 +6935,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 4006668133275533786}
   m_Direction: 0
   m_MinValue: 0.0001
-  m_MaxValue: 2
+  m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 0.0001
   m_OnValueChanged:

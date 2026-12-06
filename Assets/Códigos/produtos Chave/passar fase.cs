@@ -64,23 +64,25 @@ public class passarfase : MonoBehaviour
         { 
             if (Pontos == 300)
             {
+                Time.timeScale = 1.0f;
                 Cursor.lockState = CursorLockMode.Locked;
                 Cursor.visible = false;
                 telaDoVideo.SetActive(true);
                 TocadorVideo.Play();
+                Invoke("voltarInicio", 170f);
             }
             else if (Pontos < 300)
             {
                 voltarInicio();
             }
-            Invoke("voltarInicio", 171f);
-            }
+        }
     }
 
     public void voltarInicio()
     {
         SceneManager.LoadScene("TelaInicial");
     }
+
     void proximaFase()
     {
         if (PodeIr)

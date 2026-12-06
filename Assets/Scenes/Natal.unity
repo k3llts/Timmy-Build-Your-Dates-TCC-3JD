@@ -11780,7 +11780,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 24300002, guid: 549b44e9e6706b54fb70f511ab38f416, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: ff3a9eb0d635e784da7c900b0fcf2fd7, type: 3}
+  m_Resource: {fileID: 8300000, guid: 15a2b34756d7ea54591c3228a0a8a23a, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -17012,7 +17012,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 4634744406318920840}
   m_Direction: 0
   m_MinValue: 0.0001
-  m_MaxValue: 0.5
+  m_MaxValue: 1
   m_WholeNumbers: 0
   m_Value: 0.0001
   m_OnValueChanged:
