@@ -10,7 +10,7 @@ public class passarfase : MonoBehaviour
     public GameObject telaDoVideo;
 
 
-    public static int Pontos = 0;
+    public static int Pontos = 300;
     public GameObject StrNormal;
     public GameObject StrSorridente;
     public GameObject StrFeliz;
@@ -48,6 +48,11 @@ public class passarfase : MonoBehaviour
         else if (!PodeIr)
         {
             semMensagemFimFase();
+        }
+
+        if (telaDoVideo.activeSelf && Input.GetKeyDown(KeyCode.Space))
+        {
+            voltarInicio();
         }
     }
     private void OnTriggerEnter(Collider other)

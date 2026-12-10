@@ -17,6 +17,10 @@ public class Config : MonoBehaviour
 
         volume.value = 1f;
         Volume(0.5f);
+
+
+        int qualidadeAtual = PlayerPrefs.GetInt("NivelQualidade", 2);
+        QualitySettings.SetQualityLevel(qualidadeAtual, true);
     }
     public void Sensibilidade(float valor)
     {
@@ -34,18 +38,25 @@ public class Config : MonoBehaviour
 
    public void Batata() 
     {
-        QualitySettings.SetQualityLevel(0, true);
+        GuardarQualidade(0);
     }
     public void Low()
     {
-        QualitySettings.SetQualityLevel(1, true);
+        GuardarQualidade(1);
     }
     public void Mid()
     {
-        QualitySettings.SetQualityLevel(2, true);
+        GuardarQualidade(2);
     }
     public void Ultra()
     {
-        QualitySettings.SetQualityLevel(3, true);
+        GuardarQualidade(3);
+    }
+
+    private void GuardarQualidade(int indice)
+    {
+        QualitySettings.SetQualityLevel(indice, true);
+        PlayerPrefs.SetInt("NivelQualidade", indice);
+        PlayerPrefs.Save(); // Garante que o valor seja gravado na memória imediatamente
     }
 }
