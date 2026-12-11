@@ -50,7 +50,7 @@ public class passarfase : MonoBehaviour
             semMensagemFimFase();
         }
 
-        if (telaDoVideo.activeSelf && Input.GetKeyDown(KeyCode.Space))
+        if (telaDoVideo != null && telaDoVideo.activeSelf && Input.GetKeyDown(KeyCode.Space))
         {
             voltarInicio();
         }
